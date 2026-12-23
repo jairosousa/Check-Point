@@ -35,7 +35,7 @@
     "devDependencies": {
         "@angular/cli": "22.3.2",
         "@angular/compiler-cli": "7.2.16",
-        "@ngtools/webpack": "7.0.6",
+        "@ngtools/webpack": "7.3.10",
         "@types/jest": "23.3.9",
         "@types/node": "10.12.10",
         "angular-router-loader": "0.8.5",
